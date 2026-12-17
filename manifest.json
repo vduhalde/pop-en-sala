@@ -1,0 +1,13 @@
+{
+  "name": "POP en sala · Trade SPMK",
+  "short_name": "POP en sala",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFD43B",
+  "theme_color": "#E0201B",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
